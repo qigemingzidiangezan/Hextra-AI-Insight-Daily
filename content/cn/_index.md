@@ -13,7 +13,7 @@ AI 资讯日报
 {{< /hextra/hero-headline >}}
 
 <div style="margin-top: 2rem; margin-bottom: 4rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
-  {{< hextra/hero-badge link="/2026-12/2026-12-03" >}}🚀 阅读今日日报{{< /hextra/hero-badge >}}
+  {{< hextra/hero-badge link="/2026-12/2026-12-04" >}}🚀 阅读今日日报{{< /hextra/hero-badge >}}
   {{< hextra/hero-badge link="/blog/weekly" >}}📊 浏览 AI 周报{{< /hextra/hero-badge >}}
   {{< hextra/hero-badge link="https://github.com/qigemingzidiangezan" >}}🤝 GitHub{{< /hextra/hero-badge >}}
 </div>
@@ -36,12 +36,12 @@ AI 资讯日报
 
 {{< cards cols="3" >}}
 <!-- LATEST_6_CARDS_START -->
+{{< card link="/2026-12/2026-12-04" title="AI资讯日报 2026/12/4" subtitle="AI内容摘要 今日AI领域多点爆发，网络安全与基础设施压力成为焦点。多巨头联合警告AI带来的密码学风险并推动加密技术升级，直接导致比特币价格暴跌；同时，OpenAI因数据中心带来的气候污染问题面临人权投诉。在应用端，Google推出AI游戏..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-03" title="AI资讯日报 2026/12/3" subtitle="AI内容摘要 今日AI领域动态频繁，各大科技巨头持续推进产品与政策升级：Google发布了更快速且具备主动抢答能力的Gemini 4语音模型，并优化了搜索中的AI功能及隐私设置；OpenAI大幅下调了AI Agent服务“Dots”的价格；..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-01" title="AI资讯日报 2026/12/1" subtitle="AI内容摘要 今日AI领域动态复杂，既有技术产品竞争升级（Amazon推出AI办公套件挑战巨头，Apple通过内容许可提升Siri），也有AI滥用带来的挑战（Valve因“AI劣质内容”取消游戏节，College Board数据泄露疑与AI..." icon="calendar" >}}
 {{< card link="/2026-11/2026-11-30" title="AI资讯日报 2026/11/30" subtitle="AI内容摘要 本周AI领域焦点事件频出，英伟达CEO黄仁勋将出席国会听证，凸显AI产业监管日益受到关注。同时，Character.AI因用户数据隐私问题面临42州总检察长的联合调查，再次警示AI伦理与数据保护的重要性。在技术发展方面，Spa..." icon="calendar" >}}
 {{< card link="/2026-11/2026-11-29" title="AI资讯日报 2026/11/29" subtitle="AI内容摘要 本周AI领域动态频频，技术创新与产业合作持续深化。三星正在测试AI照片角度调整功能，提升图像编辑能力；谷歌旗下Android通过AI赋能用户自定义小部件，增强个性化体验。同时，SpaceX获批部署百万级AI数据中心卫星，预示未..." icon="calendar" >}}
 {{< card link="/2026-11/2026-11-28" title="AI资讯日报 2026/11/28" subtitle="AI内容摘要 今日AI领域动态丰富，涵盖产品创新、市场合作、伦理隐私及基础设施建设。产品方面，Android推出了由AI驱动的个性化小组件，Nothing全面展示了其AI智能耳机。市场合作方面，亚马逊正与Meta洽谈整合Muse AI购物代..." icon="calendar" >}}
-{{< card link="/2026-11/2026-11-27" title="AI资讯日报 2026/11/27" subtitle="AI内容摘要 今日AI领域动态丰富，既有AI产品创新与整合，如Nothing展示AI耳机、Amazon或将整合Meta Muse AI购物功能，也有重要基础设施进展，FCC批准SpaceX部署百万级AI数据中心卫星。同时，AI隐私与合规问题..." icon="calendar" >}}
 <!-- LATEST_6_CARDS_END -->
 {{< /cards >}}
 
@@ -53,7 +53,7 @@ AI 资讯日报
 初次访问？请先阅读 [AI 周报](/blog/weekly/)。它可以帮你快速梳理近期行业最重要的变化，避免陷入信息碎片的海洋。
 
 ### 2. 保持每日同步
-如果您想紧跟技术最前沿，直接进入 [AI 资讯日报归档](/2026-12/2026-12-03)。每天仅需 5 分钟，即可同步全球 AI 节奏。
+如果您想紧跟技术最前沿，直接进入 [AI 资讯日报归档](/2026-12/2026-12-04)。每天仅需 5 分钟，即可同步全球 AI 节奏。
 
 ### 3. 探索深度实践
 了解本站初衷，并在 [博客](/blog/) 中获取系统的 AI 工具应用与效率提升指南。
