@@ -4,24 +4,24 @@ type: page
 sidebar:
   exclude: true
 ---
-# 📬 Get in Touch
+# Contact Me 📬
 
-🗣️ Your feedback and suggestions mean the world to me. Drop a line if you've got questions, want to team up, or need a hand—just hit me up through the channels below.
+Your thoughts, feedback, and ideas are always welcome here. Feel free to hit me up through any of the channels below if you've got questions, want to collab, or need some backup. 🤝
 
-⚡ I promise to get back to your emails ASAP!
+Replies to your emails are guaranteed to land in your inbox ASAP. ⚡
 
 ---
 
-## **📬 Connect With Me**
+## **Get in Touch** 📲
 
-*   **📧 Email:**
+*   **Email:** 📩
     *   [justlikemaki@qq.com](mailto:justlikemaki@qq.com)
 
-*   **💬 Personal WeChat:**
+*   **WeChat:** 💬
     *   {{< cards >}}
-        {{< card link="https://raw.githubusercontent.com/justlovemaki/CloudFlare-AI-Insight-Daily/refs/heads/main/docs/images/wechat.png" title="Personal WeChat" subtitle="Hit me up for a chat" image="https://raw.githubusercontent.com/justlovemaki/CloudFlare-AI-Insight-Daily/refs/heads/main/docs/images/wechat.png">}}
+        {{< card link="https://raw.githubusercontent.com/justlovemaki/CloudFlare-AI-Insight-Daily/refs/heads/main/docs/images/wechat.png" title="Personal WeChat" subtitle="Let's connect and chat" image="https://raw.githubusercontent.com/justlovemaki/CloudFlare-AI-Insight-Daily/refs/heads/main/docs/images/wechat.png">}}
         {{< /cards >}}
 
-*   **⏰ Office Hours:**
+*   **Office Hours:** ⏰
     *   Monday through Friday, 9:00 AM - 6:00 PM (GMT+8)
-    *   (Closed on weekends and public holidays)
+    *   (Off-duty on weekends and public holidays) 🌴
