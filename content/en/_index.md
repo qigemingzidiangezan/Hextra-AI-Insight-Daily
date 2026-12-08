@@ -46,13 +46,13 @@ cascade:
 {{% steps %}}
 
 <h3>1. Build a Big-Picture View!</h3>
-AI Weekly is your ultimate starting point if you're just dipping your toes into the AI waters! This must-have resource helps you quickly grok major industry shifts, so you won't get lost in a sea of fragmented info. Seriously, prep yourself to supercharge your learning, stat! Let's get you up to speed! 📈⚡
+AI Weekly serves as your ultimate starting point when you're just dipping your toes into the AI waters! This must-have resource helps you quickly grok major industry shifts, so you won't get lost in a sea of fragmented info. Seriously, prep yourself to supercharge your learning, stat! Let's get you up to speed! 📈⚡
 
 <h3>2. Stay in Daily Sync!</h3>
-The AI Daily Archive is your daily dose to stay absolutely dialed in on everything AI! Honestly, just a quick 5 minutes here each day will keep you perfectly grooving with the global AI rhythm. So, keep your edge sharp and never miss a beat! Stay informed! ⏱️✔️
+The AI Daily Archive acts as your daily dose to stay absolutely dialed in on everything AI! Honestly, just a quick 5 minutes here each day will keep you perfectly grooving with the global AI rhythm. So, keep your edge sharp and never miss a beat! Stay informed! ⏱️✔️
 
 <h3>3. Explore Deeper Practice!</h3>
-The Blog is your ultimate playground for deep dives and hands-on action, especially if you're itching to truly geek out! This section is packed with structured guides on AI tools, workflows, and how to seriously turbocharge your productivity. So go on, unleash that inner tech wizard! Let's get productive! 💻💪
+The Blog functions as your ultimate playground for deep dives and hands-on action, especially if you're itching to truly geek out! This section is packed with structured guides on AI tools, workflows, and how to seriously turbocharge your productivity. So go on, unleash that inner tech wizard! Let's get productive! 💻💪
 
 {{% /steps %}}
 
@@ -71,6 +71,6 @@ The Blog is your ultimate playground for deep dives and hands-on action, especia
 <h2>Let's Connect!</h2>
 
 {{< cards cols="2" >}}
-  {{< card link="https://github.com/justlovemaki" title="Business Contact" icon="mail" subtitle="Business Contact: If you've got a brilliant partnership idea, want to swap resources, or just hit us up with feedback, seriously, don't be shy—reach out! We'd love to hear from you! Drop us a line! 🤝📧" >}}
-  {{< card link="/en/blog/index.xml" title="RSS Subscription" icon="globe-alt" subtitle="RSS Subscription: If you're craving the freshest updates the instant they land, then totally get hooked up with our RSS feed! Don't miss a beat! Stay connected! 📡🌐" >}}
+  {{< card link="https://github.com/justlovemaki" title="Business Contact" icon="mail" subtitle="Business Contact is all about reaching out: if you've got a brilliant partnership idea, want to swap resources, or just hit us up with feedback, seriously, don't be shy—drop us a line! We'd love to hear from you! 🤝📧" >}}
+  {{< card link="/en/blog/index.xml" title="RSS Subscription" icon="globe-alt" subtitle="RSS Subscription is totally your go-to: if you're craving the freshest updates the instant they land, get hooked up with our feed right now! Don't miss a beat! Stay connected! 📡🌐" >}}
 {{< /cards >}}
