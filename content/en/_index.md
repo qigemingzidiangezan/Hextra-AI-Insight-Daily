@@ -45,14 +45,14 @@ cascade:
 
 {{% steps %}}
 
-<h3>1. Build a Big-Picture View!</h3>
-AI Weekly serves as your ultimate starting point when you're just dipping your toes into the AI waters! This must-have resource helps you quickly grok major industry shifts, so you won't get lost in a sea of fragmented info. Seriously, prep yourself to supercharge your learning, stat! Let's get you up to speed! 📈⚡
+<h3>1. AI Weekly</h3>
+AI Weekly serves as your ultimate starting point when you're just dipping your toes into the AI waters, helping you build a big-picture view! This must-have resource helps you quickly grok major industry shifts, so you won't get lost in a sea of fragmented info. Seriously, prep yourself to supercharge your learning, stat! Let's get you up to speed! 📈⚡
 
-<h3>2. Stay in Daily Sync!</h3>
-The AI Daily Archive acts as your daily dose to stay absolutely dialed in on everything AI! Honestly, just a quick 5 minutes here each day will keep you perfectly grooving with the global AI rhythm. So, keep your edge sharp and never miss a beat! Stay informed! ⏱️✔️
+<h3>2. The AI Daily Archive</h3>
+The AI Daily Archive acts as your daily dose to stay in daily sync and absolutely dialed in on everything AI! Honestly, just a quick 5 minutes here each day will keep you perfectly grooving with the global AI rhythm. So, keep your edge sharp and never miss a beat! Stay informed! ⏱️✔️
 
-<h3>3. Explore Deeper Practice!</h3>
-The Blog functions as your ultimate playground for deep dives and hands-on action, especially if you're itching to truly geek out! This section is packed with structured guides on AI tools, workflows, and how to seriously turbocharge your productivity. So go on, unleash that inner tech wizard! Let's get productive! 💻💪
+<h3>3. The Blog</h3>
+The Blog functions as your ultimate playground for explore deeper practice with deep dives and hands-on action, especially if you're itching to truly geek out! This section is packed with structured guides on AI tools, workflows, and how to seriously turbocharge your productivity. So go on, unleash that inner tech wizard! Let's get productive! 💻💪
 
 {{% /steps %}}
 

@@ -7,7 +7,7 @@ sidebar:
 #### 👋 Hexi 2077 / justlovemaki
 
 > Ten years of coding left my fingertips cold, and the block in my chest remains unvented. 💻
-> Suddenly hearing the thunder of AI roll, I swear to fight a battle up in the clouds! ☁️
+> Suddenly hearing the thunder of AI roll, I vow to battle the clouds for a shot! ⚡
 
 #### 🚀 My Coding Philosophy
 
@@ -16,11 +16,11 @@ sidebar:
 #### ✨ Masterpieces
 
 *   **[Open Source Contribution / AIClient-2-API](https://github.com/justlovemaki/AIClient-2-API)**:
-    *   API proxy service, a powerful one, wraps client-only LLM capabilities—like Gemini CLI, Antigravity, Qwen Code, and Kiro—into local OpenAI-compatible interfaces, rockin' account pool management, smart rotation, auto failover, and system prompt management. ⚡
+    *   AIClient-2-API is a robust API proxy service wrapping client-only LLM capabilities—like Gemini CLI, Antigravity, Qwen Code, and Kiro—into a local OpenAI-compatible interface, packing account pool management, smart polling, auto-failover, and system prompt management. 🛠️
 *   **[Open Source Contribution / OpenClaw-Docker-CN-IM](https://github.com/justlovemaki/OpenClaw-Docker-CN-IM)**:
-    *   Docker image, a customized one for OpenClaw's Chinese IM plugin integration, comes pre-installed and configured with mainstream Chinese IM platform plugins like Lark, DingTalk, QQ bot, and WeChat Work, dropping a fast-deploy multi-platform AI bot gateway right in your lap. 🐳
-*   GitHub, my [GitHub](https://github.com/justlovemaki), holds all the juicy project details. 🔍
+    *   OpenClaw-Docker-CN-IM is a Docker image integrating China IM plugins for OpenClaw, pre-installing and configuring mainstream Chinese IM platform plugins like Feishu, DingTalk, QQ bots, and WeChat Work for quick deployment of multi-platform AI bot gateways. 🐳
+*   Check out my [GitHub](https://github.com/justlovemaki) for more project details! 📂
 
 #### 🌱 Current Exploration
 
-LLM applications and website SEO have got me hooked, and I'm diving headfirst into learning and hands-on practice. 🚀
+LLM applications and website SEO are what I'm super stoked about right now, and I'm diving headfirst into learning and hands-on practice. 🔥
