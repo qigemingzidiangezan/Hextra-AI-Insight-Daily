@@ -13,7 +13,7 @@ AI 资讯日报
 {{< /hextra/hero-headline >}}
 
 <div style="margin-top: 2rem; margin-bottom: 4rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
-  {{< hextra/hero-badge link="/2026-12/2026-12-08" >}}🚀 阅读今日日报{{< /hextra/hero-badge >}}
+  {{< hextra/hero-badge link="/2026-12/2026-12-09" >}}🚀 阅读今日日报{{< /hextra/hero-badge >}}
   {{< hextra/hero-badge link="/blog/weekly" >}}📊 浏览 AI 周报{{< /hextra/hero-badge >}}
   {{< hextra/hero-badge link="https://github.com/qigemingzidiangezan" >}}🤝 GitHub{{< /hextra/hero-badge >}}
 </div>
@@ -36,12 +36,12 @@ AI 资讯日报
 
 {{< cards cols="3" >}}
 <!-- LATEST_6_CARDS_START -->
+{{< card link="/2026-12/2026-12-09" title="AI资讯日报 2026/12/9" subtitle="AI内容摘要 今日AI领域多维度动态频发：Anthropic收紧Claude在密码学安全研究方面的权限以防范潜在风险；微软总裁Brad Smith公开发出“人类已失去对AI控制”的严厉警告；同时，在产品与法律层面，Canva与谷歌分别推出了..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-08" title="AI资讯日报 2026/12/8" subtitle="AI内容摘要 今日AI..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-07" title="AI资讯日报 2026/12/7" subtitle="AI内容摘要 今日AI领域动态频传：苹果正蓄力将Siri打造为全功能AI Agent，并有望为其构建专属应用商店；与此同时，平台治理与安全合规成为焦点，YouTube宣布对AI生成音乐取消平台变现资格，OpenAI与Anthropic联合指..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-06" title="AI资讯日报 2026/12/6" subtitle="AI内容摘要 今日AI领域动态频繁：OpenAI与Anthropic联合警告称发现互联网加密机制的“脆弱性”；网络安全事件频发，DoorDash透露其系统遭“自动化AI工具”黑客攻击；同时，AI视频生成技术正重塑现实边界，引发业界对虚假内容..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-05" title="AI资讯日报 2026/12/5" subtitle="AI内容摘要 今日AI领域动态频传，主要集中在产业监管、网络安全与前沿应用方面。英伟达CEO黄仁勋出席国会闭门听证会引发政商界高度关注；安全领域敲响警钟，DoorDash遭遇黑客利用“自动化AI工具”发动网络攻击，加密AI破译的传闻也甚嚣尘..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-04" title="AI资讯日报 2026/12/4" subtitle="AI内容摘要 今日AI领域多点开法，监管与合规压力持续加剧：OpenAI因数据中心带来的气候污染问题面临人权投诉；英伟达CEO黄仁勋出席国会闭门听证会，芯片流向问题备受关注；同时，亚马逊下架了存在严重安全隐患的AI儿童玩具。在产品与创新方面..." icon="calendar" >}}
-{{< card link="/2026-12/2026-12-04" title="AI资讯日报 2026/12/4" subtitle="AI内容摘要 今日AI领域多点爆发，网络安全与基础设施压力成为焦点。多巨头联合警告AI带来的密码学风险并推动加密技术升级，直接导致比特币价格暴跌；同时，OpenAI因数据中心带来的气候污染问题面临人权投诉。在应用端，Google推出AI游戏..." icon="calendar" >}}
 <!-- LATEST_6_CARDS_END -->
 {{< /cards >}}
 
@@ -53,7 +53,7 @@ AI 资讯日报
 初次访问？请先阅读 [AI 周报](/blog/weekly/)。它可以帮你快速梳理近期行业最重要的变化，避免陷入信息碎片的海洋。
 
 ### 2. 保持每日同步
-如果您想紧跟技术最前沿，直接进入 [AI 资讯日报归档](/2026-12/2026-12-08)。每天仅需 5 分钟，即可同步全球 AI 节奏。
+如果您想紧跟技术最前沿，直接进入 [AI 资讯日报归档](/2026-12/2026-12-09)。每天仅需 5 分钟，即可同步全球 AI 节奏。
 
 ### 3. 探索深度实践
 了解本站初衷，并在 [博客](/blog/) 中获取系统的 AI 工具应用与效率提升指南。
