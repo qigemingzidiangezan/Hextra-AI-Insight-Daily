@@ -6,21 +6,21 @@ sidebar:
 ---
 #### 👋 Hexi 2077 / justlovemaki
 
-> Ten years of coding left my fingertips cold, and the block in my chest remains unvented. 💻
-> Suddenly hearing the thunder of AI roll, I vow to battle the clouds for a shot! ⚡
+> Ten years of coding left my fingertips cold, yet my inner fire still burns bold.
+> Suddenly AI stirs like a thunderous gale, into the cloud I'll soar or fail! ⚡
 
 #### 🚀 My Coding Philosophy
 
-> Tech serves the people! 🤝
+> Tech serves the people, period. 🛠️
 
 #### ✨ Masterpieces
 
 *   **[Open Source Contribution / AIClient-2-API](https://github.com/justlovemaki/AIClient-2-API)**:
-    *   AIClient-2-API is a robust API proxy service wrapping client-only LLM capabilities—like Gemini CLI, Antigravity, Qwen Code, and Kiro—into a local OpenAI-compatible interface, packing account pool management, smart polling, auto-failover, and system prompt management. 🛠️
+    *   AIClient-2-API is a robust API proxy service that wraps client-only large models like Gemini CLI, Antigravity, Qwen Code, and Kiro into local OpenAI-compatible interfaces, nailing account pool management, smart round-robin load balancing, auto-failover, and system prompt management. 🤖
 *   **[Open Source Contribution / OpenClaw-Docker-CN-IM](https://github.com/justlovemaki/OpenClaw-Docker-CN-IM)**:
-    *   OpenClaw-Docker-CN-IM is a Docker image integrating China IM plugins for OpenClaw, pre-installing and configuring mainstream Chinese IM platform plugins like Feishu, DingTalk, QQ bots, and WeChat Work for quick deployment of multi-platform AI bot gateways. 🐳
-*   Check out my [GitHub](https://github.com/justlovemaki) for more project details! 📂
+    *   OpenClaw-Docker-CN-IM is a Docker image featuring integrated plugins for Chinese instant messaging platforms, pre-installing and configuring bots for mainstream options like Lark, DingTalk, QQ, and WeChat Work to spin up multi-platform AI bot gateways in a flash. 🚀
+*   Head over to my [GitHub](https://github.com/justlovemaki) to scope out more project details. 🔍
 
-#### 🌱 Current Exploration
+#### 🌱 Current Quests
 
-LLM applications and website SEO are what I'm super stoked about right now, and I'm diving headfirst into learning and hands-on practice. 🔥
+LLM apps and website SEO are currently dominating my radar, and I'm diving headfirst into learning and hands-on practice. 🎯
