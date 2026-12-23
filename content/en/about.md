@@ -4,23 +4,23 @@ type: about
 sidebar:
   exclude: true
 ---
-#### 👋 Hexi 2077 / justlovemaki 💻
+#### 👋 Hexi 2077 / justlovemaki
 
-> A decade of coding left my fingertips cold, and unyielding ambitions stayed locked in my chest. 
-> Suddenly, AI winds and thunder started roaring, and I swear to battle it out in the cloud! 🚀
+> Ten years of coding left my fingertips cold, a heavy weight still lingering in my chest. ⚡
+> Suddenly, AI winds and thunder start to roar, time to leap sky-high and give it my all! 🔥
 
-#### 🚀 My Coding Philosophy 💡
+#### 🚀 My Coding Philosophy
 
-> Technology serves the people! 🙌
+> Tech is here to serve the people! 💡
 
-#### ✨ Masterpieces 🏆
+#### ✨ Masterpieces
 
 *   **[Open Source Contribution / AIClient-2-API](https://github.com/justlovemaki/AIClient-2-API)**:
-    *   AIClient-2-API is a robust API proxy service that wraps client-only large language model capabilities (like Gemini CLI, Antigravity, Qwen Code, and Kiro) into a local OpenAI-compatible interface, packing account pool management, smart polling, automatic failover, and system prompt management. 🛠️
+    *   AIClient-2-API is a beastly API proxy service, wrapping client-only large language models like Gemini CLI, Antigravity, Qwen Code, and Kiro into local OpenAI-compatible endpoints, while flexing account pooling, smart load balancing, automatic failover, and system prompt management. 🛠️
 *   **[Open Source Contribution / OpenClaw-Docker-CN-IM](https://github.com/justlovemaki/OpenClaw-Docker-CN-IM)**:
-    *   OpenClaw-Docker-CN-IM is a Docker image for the OpenClaw Chinese IM plugin bundle, pre-installing and configuring plugins for mainstream Chinese IM platforms like Lark, DingTalk, QQ bots, and WeChat Work, letting you rapidly deploy a multi-platform AI bot gateway. 🐳
-*   Check out my [GitHub](https://github.com/justlovemaki) for more project details! 👀
+    *   OpenClaw-Docker-CN-IM is a Docker image pre-loaded with plug-ins for major Chinese IM platforms like Lark, DingTalk, QQ bots, and WeChat Work, dropping you a quick-to-deploy multi-platform AI bot gateway. 🐳
+*   Check out my [GitHub](https://github.com/justlovemaki) for more project details! 🌐
 
-#### 🌱 Current Explorations 🔭
+#### 🌱 Current Exploration
 
-> LLM applications and website SEO are my current obsessions, and I am diving headfirst into learning and hands-on practice. ⚡
+LLM applications and website SEO have totally hooked me, and I am diving headfirst into learning and grinding them out. 🚀
