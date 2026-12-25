@@ -6,21 +6,21 @@ sidebar:
 ---
 #### 👋 Hexi 2077 / justlovemaki
 
-> Ten years of coding left my fingertips cold, yet my inner fire still burns bold.
-> Suddenly AI stirs up a storm so grand, I'll ride the thunder across the land! ⚡
+> Ten years of coding left my fingertips cold, yet burning ambitions still refuse to be tamled. ⚡
+> Suddenly hearing the thunderous roar of AI winds, I vow to battle the clouds for one epic run! 🚀
 
-#### 🚀 My Coding Philosophy 💻
+#### 🚀 My Coding Philosophy
 
-> Serving the people with tech is what it's all about! 🛠️
+> Technology is here to serve the people! 💡
 
-#### ✨ Featured Projects 🌟
+#### ✨ Masterpieces
 
 *   **[Open Source Contribution / AIClient-2-API](https://github.com/justlovemaki/AIClient-2-API)**:
-    *   AIClient-2-API is a beefed-up proxy service that wraps client-only LLM capabilities—like Gemini CLI, Antigravity, Qwen Code, and Kiro—into a local OpenAI-compatible interface, while throwing in account pool management, smart round-robin load balancing, automatic failover, and system prompt management. 🔥
+    *   AIClient-2-API is a beastly API proxy service that wraps client-only large models like Gemini CLI, Antigravity, Qwen Code, and Kiro into local OpenAI-compatible endpoints, rocking account pool management, smart polling, automatic failover, and system prompt management. 🔥
 *   **[Open Source Contribution / OpenClaw-Docker-CN-IM](https://github.com/justlovemaki/OpenClaw-Docker-CN-IM)**:
-    *   OpenClaw-Docker-CN-IM is a Docker image packed with pre-installed Chinese IM plugins for Feishu, DingTalk, QQ bots, and WeChat Work, letting you spin up a multi-platform AI bot gateway in no time flat. 🚀
-*   Check out my [GitHub](https://github.com/justlovemaki) for more project goodies. 📂
+    *   OpenClaw-Docker-CN-IM is a Docker image packed with integrated Chinese IM plugins for OpenClaw, pre-loaded with setups for mainstream Chinese IM bots like Feishu, DingTalk, QQ, and WeChat Work so you can rapidly deploy a multi-platform AI bot gateway. 🐳
+*   Check out my [GitHub](https://github.com/justlovemaki) for way more project details! 💻
 
-#### 🌱 Current Quests 🎯
+#### 🌱 Current Explorations
 
-*LLM applications and website SEO* have totally captured my attention, and I'm grinding away hard on learning and building stuff with them right now. 🧠
+LLM applications and website SEO are currently totally capturing my obsession, and I am diving headfirst into learning and hands-on practice. 🎯

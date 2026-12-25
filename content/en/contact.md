@@ -6,13 +6,13 @@ sidebar:
 ---
 # Contact Me 📬
 
-Your thoughts and feedback are super important to me! Hit me up through the channels below if you've got questions, want to team up, or need a hand with anything. 🤝
+Your thoughts and feedback are super welcome here! Hit me up through the channels below if you’ve got questions, want to team up, or need a hand with something. 🤝
 
-My inbox is always checked regularly, and I promise to get back to you ASAP! ⚡
+Your emails will get a reply from me in a flash. ⚡
 
 ---
 
-## **Get in Touch** 📞
+## **Get in Touch** 📲
 
 *   **Email:**
     *   [justlikemaki@qq.com](mailto:justlikemaki@qq.com)
@@ -23,5 +23,5 @@ My inbox is always checked regularly, and I promise to get back to you ASAP! ⚡
         {{< /cards >}}
 
 *   **Office Hours:**
-    *   Monday to Friday, 9:00 AM - 6:00 PM (GMT+8) 🕒
-    *   (Offline on weekends and public holidays)
+    *   Monday through Friday, 9:00 AM - 6:00 PM (GMT+8) 🕒
+    *   (Closed on weekends and public holidays) 🌴
