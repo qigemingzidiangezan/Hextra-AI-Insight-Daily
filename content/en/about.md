@@ -4,23 +4,23 @@ type: about
 sidebar:
   exclude: true
 ---
-#### 👋 Hexi 2077 / justlovemaki
+#### 👋 Hexi 2077 / justlovemaki 💻
 
-> Ten years of coding left my fingertips cold, but the ambition in my chest remains untold. ⚡
-> Suddenly, the winds of AI thunder and roar, I vow to battle the cloud sky once more! 🚀
+> A decade of coding left my fingertips cold, yet unyielding ambitions still burn in my soul. ❄️
+> Suddenly, the winds of AI thunder across the land, and I'm ready to battle the skies with all I've got! ⚡
 
-#### 🚀 My Coding Philosophy
+#### 🚀 My Coding Philosophy 💡
 
-> Tech serving the people is the game! 💡
+> Serving the people with technology! 🤝
 
-#### ✨ Masterpieces
+#### ✨ Masterpieces 🏆
 
-*   **[Open Source Contribution / AIClient-2-API](https://github.com/justlovemaki/AIClient-2-API)**:
-    *   AIClient-2-API is a robust API proxy service that wraps client-only large language models like Gemini CLI, Antigravity, Qwen Code, and Kiro into local OpenAI-compatible interfaces, while rocking account pool management, smart round-robin load balancing, automatic failover, and system prompt management. 🛠️
-*   **[Open Source Contribution / OpenClaw-Docker-CN-IM](https://github.com/justlovemaki/OpenClaw-Docker-CN-IM)**:
-    *   OpenClaw-Docker-CN-IM is a Docker image for the OpenClaw Chinese IM plugin bundle, pre-installed and configured with plugins for mainstream Chinese IM platforms like Lark, DingTalk, QQ bots, and WeChat Work, letting you deploy a multi-platform AI bot gateway in a flash. 🐳
-*   Head over to my [GitHub](https://github.com/justlovemaki) to check out more project deets! 🔍
+*   **[Open Source Contribution / AIClient-2-API](https://github.com/justlovemaki/AIClient-2-API)**: 🛠️
+    *   **AIClient-2-API** is a kickass API proxy service that wraps client-only large language model capabilities—like Gemini CLI, Antigravity, Qwen Code, and Kiro—into a local OpenAI-compatible interface, rocking account pooling, smart round-robin load balancing, automatic failover, and system prompt management. 🔥
+*   **[Open Source Contribution / OpenClaw-Docker-CN-IM](https://github.com/justlovemaki/OpenClaw-Docker-CN-IM)**: 🐳
+    *   **OpenClaw-Docker-CN-IM** is a Docker image for the OpenClaw Chinese IM plugin integration, pre-packed and wired up with plugins for mainstream Chinese messaging platforms like Lark (Feishu), DingTalk, QQ bots, and WeChat Work, letting you spin up a multi-platform AI bot gateway in no time flat. 🚀
+*   Check out more project details on my [GitHub](https://github.com/justlovemaki). 🐱
 
-#### 🌱 Current Quests
+#### 🌱 Current Exploration 🔍
 
-LLM applications and website SEO are totally my jam right now, and I'm grinding hard on learning and building with them every single day. 🌱
+*   **LLM applications and website SEO** are totally grabbing my attention right now, and I'm diving headfirst into learning and hands-on practice. 🎯
