@@ -4,23 +4,23 @@ type: about
 sidebar:
   exclude: true
 ---
-#### 👋 Hexi 2077 / justlovemaki 💻
+#### 👋 Hexi 2077 / justlovemaki
 
-> A decade of coding left my fingertips cold, yet unyielding ambitions still burn in my soul. ❄️
-> Suddenly, the winds of AI thunder across the land, and I'm ready to battle the skies with all I've got! ⚡
+> Ten years of coding left my fingertips cold, but the ambition in my chest remains fierce and untold. ⚡
+> Suddenly hearing the thunderous roar of AI, I vow to battle the clouds and give it a try! 🚀
 
-#### 🚀 My Coding Philosophy 💡
+#### 🚀 My Coding Philosophy
 
-> Serving the people with technology! 🤝
+> Technology serves the people 💻
 
-#### ✨ Masterpieces 🏆
+#### ✨ Masterpieces
 
 *   **[Open Source Contribution / AIClient-2-API](https://github.com/justlovemaki/AIClient-2-API)**: 🛠️
-    *   **AIClient-2-API** is a kickass API proxy service that wraps client-only large language model capabilities—like Gemini CLI, Antigravity, Qwen Code, and Kiro—into a local OpenAI-compatible interface, rocking account pooling, smart round-robin load balancing, automatic failover, and system prompt management. 🔥
+    *   AIClient-2-API is a robust API proxy service that wraps client-only large language model capabilities—such as Gemini CLI, Antigravity, Qwen Code, and Kiro—into local OpenAI-compatible interfaces, featuring account pool management, smart load balancing, automatic failover, and system prompt management.
 *   **[Open Source Contribution / OpenClaw-Docker-CN-IM](https://github.com/justlovemaki/OpenClaw-Docker-CN-IM)**: 🐳
-    *   **OpenClaw-Docker-CN-IM** is a Docker image for the OpenClaw Chinese IM plugin integration, pre-packed and wired up with plugins for mainstream Chinese messaging platforms like Lark (Feishu), DingTalk, QQ bots, and WeChat Work, letting you spin up a multi-platform AI bot gateway in no time flat. 🚀
-*   Check out more project details on my [GitHub](https://github.com/justlovemaki). 🐱
+    *   OpenClaw-Docker-CN-IM is a Docker image for the integrated Chinese IM plugin version of OpenClaw, pre-installed and configured with plugins for mainstream Chinese IM platforms like Lark, DingTalk, QQ bots, and WeChat Work, enabling rapid deployment of multi-platform AI bot gateways.
+*   Check out my [GitHub](https://github.com/justlovemaki) for more project details. 🌐
 
-#### 🌱 Current Exploration 🔍
+#### 🌱 Current Explorations
 
-*   **LLM applications and website SEO** are totally grabbing my attention right now, and I'm diving headfirst into learning and hands-on practice. 🎯
+LLM applications and website SEO are what I'm totally hooked on right now, and I'm diving headfirst into learning and hands-on practice. 🔥

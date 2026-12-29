@@ -52,7 +52,7 @@ AI Weekly serves as your ultimate starting point when you're just dipping your t
 The AI Daily Archive acts as your daily dose to stay in daily sync and absolutely dialed in on everything AI! Honestly, just a quick 5 minutes here each day will keep you perfectly grooving with the global AI rhythm. So, keep your edge sharp and never miss a beat! Stay informed! ⏱️✔️
 
 <h3>3. The Blog</h3>
-The Blog functions as your ultimate playground for explore deeper practice with deep dives and hands-on action, especially if you're itching to truly geek out! This section is packed with structured guides on AI tools, workflows, and how to seriously turbocharge your productivity. So go on, unleash that inner tech wizard! Let's get productive! 💻💪
+The Blog functions as your ultimate playground for exploring deeper practice with deep dives and hands-on action, especially if you're itching to truly geek out! This section is packed with structured guides on AI tools, workflows, and how to seriously turbocharge your productivity. So go on, unleash that inner tech wizard! Let's get productive! 💻💪
 
 {{% /steps %}}
 

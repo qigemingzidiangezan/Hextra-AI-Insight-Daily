@@ -10,44 +10,44 @@ sidebar:
 
 ---
 
-Welcome to **ai.hubtoday** (hereinafter referred to as the "**Site**" or "**we**"). Please read the following Terms of Service carefully before using our services. Your access to or use of the Site indicates your agreement and acceptance of these terms. 🌟
+Welcome to **ai.hubtoday** (hereinafter referred to as "this site" or "we"). Please read the following terms of service carefully before using our services. Your access to or use of this site indicates your agreement and acceptance of these terms. 📄
 
 ## 1. Service Introduction
-Paid subscription content and membership services, including but not limited to blog posts, exclusive resources, e-books, and community interactions, are provided to users by the Site. Access to certain content is restricted exclusively to subscribed users. 🚀
+Paid subscription content and membership services, including but not limited to blog posts, exclusive resources, e-books, and community interaction, are provided to users by this site. Access to certain content is restricted exclusively to subscribed users. 🚀
 
 ## 2. User Registration and Accounts
-- Valid email addresses and customized passwords must be provided by users to register an account.
-- Security and all activities associated with their accounts are the responsibility of users, and transferring or sharing accounts is **strictly prohibited**.
-- The authority to **suspend or terminate** user accounts in the event of a violation of these terms is reserved by the Site. 🔒
+- Valid email addresses and passwords must be provided by users to register an account.
+- The security of their accounts and all activities conducted through them must be managed by users, and transferring or sharing accounts is **strictly prohibited**.
+- The suspension or termination of user accounts under conditions of policy violations is a right reserved by this site. 🔒
 
 ## 3. Paid Subscription Services
-- Monthly or annual billing serves as the basis for subscription services, with fees clearly displayed on the checkout page.
-- Completion of all payments is handled through third-party payment platforms (such as Stripe and PayPal), ensuring your payment information is never stored by the Site.
-- **Automatic renewal** applies to subscriptions unless cancellation is executed prior to the end of the current billing cycle.
-- **The 14-day refund policy** allows first-time subscribers to request a full refund within 14 days of purchase if they are unsatisfied with the service. Contacting us via the support email provided at the end of these terms with a stated reason for the refund is required. Only one refund opportunity is granted per user. Payments are **non-refundable** after 14 days or for non-first-time subscriptions unless otherwise mandated by law. 💳
+- Monthly and annual billing cycles are used for subscription services, with clear pricing displayed on the checkout page.
+- Payment processing for all transactions is handled via third-party payment platforms such as Stripe and PayPal, ensuring that your payment info is never stored by us.
+- Automatic renewal of subscriptions applies unless cancellation is completed prior to the end of the current billing cycle.
+- **14-Day Refund Policy**: Full refunds can be requested by first-time subscribers within 14 days of purchase if dissatisfaction arises. Contacting our support team via the email provided at the bottom of these terms with a brief explanation is required for this process. A single refund opportunity is granted per user. Payments are **non-refundable** after 14 days or for non-first-time subscriptions unless mandated by applicable law. 💸
 
 ## 4. Content Usage and Intellectual Property
-- **Copyright of all original content belongs to the Site (hubtoday)**, and unauthorized copying, republishing, or commercial use is strictly forbidden.
-- **Non-exclusive, non-transferable access rights** for personal study and reading are granted solely to users.
-- Authorization must be obtained by contacting the Site if commercial use or extensive quoting is needed. 📚
+- Copyright for all original content **belongs exclusively to this site (hubtoday)**, and unauthorized copying, reproduction, or commercial use is strictly forbidden.
+- Non-exclusive and non-transferable access rights for personal study and reading are granted solely to users.
+- Authorization requests for commercial use or extensive citations should be directed to our team. 💡
 
 ## 5. User Code of Conduct
-- **Uploading, posting, or spreading** illegal, harassing, false, offensive, or rights-infringing content is strictly prohibited by users.
-- **Using technical means** for bulk downloading, scraping, or cracking member content is strictly prohibited.
-- The authority to remove inappropriate content and **ban rule-breaking users** is held by the Site. 🛑
+- The upload, publication, or dissemination of illegal, harassing, false, offensive, or rights-violating content is **strictly prohibited**.
+- Automated bulk downloading, web scraping, or hacking attempts targeting member-only content are **forbidden**.
+- The removal of inappropriate content and the **banning of rule-breaking users** are rights maintained by this site. 🛡️
 
-## 6. Service Changes and Interruptions
-- The right to alter, suspend, or terminate some or all services at any time without prior notice is reserved by us.
-- **Liability for compensation** is not assumed by the Site for temporary service interruptions caused by force majeure, server failures, or third-party service outages. 🛠️
+## 6. Service Modifications and Interruptions
+- The modification, suspension, or termination of some or all services at any time without prior notice is a right reserved by us.
+- Liability for temporary service outages caused by force majeure, server failures, or third-party service disruptions is **not assumed** by this site. ⚠️
 
-## 7. Disclaimer
-- Information provided by the Site is intended for reference only and **does not constitute** any professional advice (such as financial, legal, or medical advice).
-- **Responsibility is disclaimed** by the Site for any direct or indirect losses incurred by users resulting from the use of the Site's content or services. ⚠️
+## 7. Disclaimer of Liability
+- Informational reference is the sole purpose of content provided on this site, which **does not constitute** any professional advice such as financial, legal, or medical guidance.
+- Responsibility for any direct or indirect losses incurred by users through the utilization of our content or services is **declined** by this site. 🔍
 
 ## 8. Governing Law
-- California state law in the United States governs these Terms of Service and their interpretation, without regard to conflict of law principles.
-- Amicable negotiations must first be attempted by both parties to resolve any disputes arising from or related to these terms; if negotiations fail, submission of the dispute to a court with jurisdiction in Santa Clara County, California is agreed to by you. ⚖️
+- The laws of the State of California, USA, govern these Terms of Service without regard to conflict of law principles.
+- Friendly negotiations should be the initial approach for resolving any disputes arising from these terms; however, if negotiations fail, jurisdiction is granted to the competent courts located in Santa Clara County, California. ⚖️
 
 ## 9. Contact Information
-- Questions regarding these terms can be directed to us through the following channel:
+- Inquiries regarding these terms can be directed to us via the following channel:
 - 📧 **Email**: [justlikemaki@foxmail.com](mailto:justlikemaki@foxmail.com)
