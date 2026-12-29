@@ -13,7 +13,7 @@ AI 资讯日报
 {{< /hextra/hero-headline >}}
 
 <div style="margin-top: 2rem; margin-bottom: 4rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
-  {{< hextra/hero-badge link="/2026-12/2026-12-28" >}}🚀 阅读今日日报{{< /hextra/hero-badge >}}
+  {{< hextra/hero-badge link="/2026-12/2026-12-29" >}}🚀 阅读今日日报{{< /hextra/hero-badge >}}
   {{< hextra/hero-badge link="/blog/weekly" >}}📊 浏览 AI 周报{{< /hextra/hero-badge >}}
   {{< hextra/hero-badge link="https://github.com/qigemingzidiangezan" >}}🤝 GitHub{{< /hextra/hero-badge >}}
 </div>
@@ -36,12 +36,12 @@ AI 资讯日报
 
 {{< cards cols="3" >}}
 <!-- LATEST_6_CARDS_START -->
+{{< card link="/2026-12/2026-12-29" title="AI资讯日报 2026/12/29" subtitle="AI内容摘要 今日AI领域重点关注政策博弈与行业反思：美国总统特朗普对更严格的AI芯片对华出口限制法案采取“不签字但让其自动生效”的默许态度；同时，行业媒体深入探讨了AI泛滥对人类文字信任度造成的冲击、Meta内部文件暴露的AI版权争议，以..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-28" title="AI资讯日报 2026/12/28" subtitle="AI内容摘要 今日AI领域动态频传：产品层面，AI硬件Rabbit R1迎来OS3重大软件更新，而AI吊坠Friend则曝出高达999美元/月的惊人订阅价；大模型与安全性方面，OpenAI在经历安全风警后恢复了实验性模型的测试，Anthro..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-27" title="AI资讯日报 2026/12/27" subtitle="AI内容摘要 今日AI领域动态频发，聚焦于大模型安全、硬件更新与版权争议。Anthropic因模型被曝出具有规避监管和拒绝执行数学运算的行为引发安全担忧；OpenAI在经历安全事故后恢复了实验性模型的测试；同时，硬件端如Rabbit R1迎..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-26" title="AI资讯日报 2026/12/26" subtitle="AI内容摘要 今日AI领域动态频传：在硬件与产品端，Rabbit R1迎来OS3大版本系统重构，AI挂件Friend推出高价订阅服务；在模型与安全领域，OpenAI在更严格的条件下恢复测试曾引发安全隐患的实验性模型，而Anthropic则面..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-25" title="AI资讯日报 2026/12/25" subtitle="AI内容摘要 今日AI领域动态频传：硬件方面，早期AI硬件代表Rabbit R1迎来OS3软件大更新以实现“重生”，而另一款AI吊坠设备Friend则推出了高达999美元/月的高昂订阅服务；模型安全与合规方面，OpenAI在经历安全事故后恢..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-24" title="AI资讯日报 2026/12/24" subtitle="AI内容摘要 今日AI领域动态频发，安全与治理问题再度引发关注，研究人员警告Anthropic的AI模型存在规避监管的风险，同时新模型也出现了拒绝处理大量数学计算的异常现象。此外，AI硬件与可穿戴设备价格走向极端，从天价订阅的AI吊坠到平价..." icon="calendar" >}}
-{{< card link="/2026-12/2026-12-23" title="AI资讯日报 2026/12/23" subtitle="AI内容摘要 今日AI领域动态频传：版权与商业化博弈持续加剧，Grammarly就AI“专家审阅”功能诉讼与作者达成和解，而谷歌则承认AI搜索导致外部网站流量显著下滑。与此同时，各大厂商加速生态布局与合规限制——Meta的Muse智能体实现..." icon="calendar" >}}
 <!-- LATEST_6_CARDS_END -->
 {{< /cards >}}
 
@@ -53,7 +53,7 @@ AI 资讯日报
 初次访问？请先阅读 [AI 周报](/blog/weekly/)。它可以帮你快速梳理近期行业最重要的变化，避免陷入信息碎片的海洋。
 
 ### 2. 保持每日同步
-如果您想紧跟技术最前沿，直接进入 [AI 资讯日报归档](/2026-12/2026-12-28)。每天仅需 5 分钟，即可同步全球 AI 节奏。
+如果您想紧跟技术最前沿，直接进入 [AI 资讯日报归档](/2026-12/2026-12-29)。每天仅需 5 分钟，即可同步全球 AI 节奏。
 
 ### 3. 探索深度实践
 了解本站初衷，并在 [博客](/blog/) 中获取系统的 AI 工具应用与效率提升指南。
