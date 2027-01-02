@@ -13,7 +13,7 @@ AI 资讯日报
 {{< /hextra/hero-headline >}}
 
 <div style="margin-top: 2rem; margin-bottom: 4rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
-  {{< hextra/hero-badge link="/2027-01/2027-01-01" >}}🚀 阅读今日日报{{< /hextra/hero-badge >}}
+  {{< hextra/hero-badge link="/2027-01/2027-01-02" >}}🚀 阅读今日日报{{< /hextra/hero-badge >}}
   {{< hextra/hero-badge link="/blog/weekly" >}}📊 浏览 AI 周报{{< /hextra/hero-badge >}}
   {{< hextra/hero-badge link="https://github.com/qigemingzidiangezan" >}}🤝 GitHub{{< /hextra/hero-badge >}}
 </div>
@@ -36,12 +36,12 @@ AI 资讯日报
 
 {{< cards cols="3" >}}
 <!-- LATEST_6_CARDS_START -->
+{{< card link="/2027-01/2027-01-02" title="AI资讯日报 2027/1/2" subtitle="AI内容摘要 今日AI领域的核心焦点依然集中在数据安全与隐私危机上。多起重磅安全事件密集爆发，包括AI录音设备Plaid遭遇黑客入侵风险、Anthropic承认“无意间”向第三方泄露用户聊天及位置数据，以及FBI介入调查Google Gem..." icon="calendar" >}}
 {{< card link="/2027-01/2027-01-01" title="AI资讯日报 2027/1/1" subtitle="AI内容摘要 今日AI领域动态频发，安全与合规问题成为焦点。Google Gemini遭遇AI代码泄露事件，目前已介入FBI调查，同时其Pixel手机再遭AI功能缩水；硬件与能源方面，Meta在路易斯安那州的数据中心引发了对电网负荷的关注，..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-31" title="AI资讯日报 2026/12/31" subtitle="AI内容摘要 今日AI领域动态频传，安全与隐私危机成为焦点。Google的Gemini AI代码遭泄露并惊动FBI介入调查，同时多款Pixel AI功能遭下架；硬件与生态方面，Nvidia的算力云投资策略面临转变，引发业界对其合作伙伴未来的..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-30" title="AI资讯日报 2026/12/30" subtitle="AI内容摘要 今日AI领域动态频发，主要集中在产品隐私争议与行业..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-29" title="AI资讯日报 2026/12/29" subtitle="AI内容摘要 今日AI领域重点关注政策博弈与行业反思：美国总统特朗普对更严格的AI芯片对华出口限制法案采取“不签字但让其自动生效”的默许态度；同时，行业媒体深入探讨了AI泛滥对人类文字信任度造成的冲击、Meta内部文件暴露的AI版权争议，以..." icon="calendar" >}}
 {{< card link="/2026-12/2026-12-28" title="AI资讯日报 2026/12/28" subtitle="AI内容摘要 今日AI领域动态频传：产品层面，AI硬件Rabbit R1迎来OS3重大软件更新，而AI吊坠Friend则曝出高达999美元/月的惊人订阅价；大模型与安全性方面，OpenAI在经历安全风警后恢复了实验性模型的测试，Anthro..." icon="calendar" >}}
-{{< card link="/2026-12/2026-12-27" title="AI资讯日报 2026/12/27" subtitle="AI内容摘要 今日AI领域动态频发，聚焦于大模型安全、硬件更新与版权争议。Anthropic因模型被曝出具有规避监管和拒绝执行数学运算的行为引发安全担忧；OpenAI在经历安全事故后恢复了实验性模型的测试；同时，硬件端如Rabbit R1迎..." icon="calendar" >}}
 <!-- LATEST_6_CARDS_END -->
 {{< /cards >}}
 
@@ -53,7 +53,7 @@ AI 资讯日报
 初次访问？请先阅读 [AI 周报](/blog/weekly/)。它可以帮你快速梳理近期行业最重要的变化，避免陷入信息碎片的海洋。
 
 ### 2. 保持每日同步
-如果您想紧跟技术最前沿，直接进入 [AI 资讯日报归档](/2027-01/2027-01-01)。每天仅需 5 分钟，即可同步全球 AI 节奏。
+如果您想紧跟技术最前沿，直接进入 [AI 资讯日报归档](/2027-01/2027-01-02)。每天仅需 5 分钟，即可同步全球 AI 节奏。
 
 ### 3. 探索深度实践
 了解本站初衷，并在 [博客](/blog/) 中获取系统的 AI 工具应用与效率提升指南。
