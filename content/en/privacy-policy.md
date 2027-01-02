@@ -4,173 +4,174 @@ type: page
 sidebar:
   exclude: true
 ---
-# Privacy Policy 🔒
 
-*Last updated: June 01, 2025* 📅
+# 隐私政策
+
+*最后更新日期：2025年6月1日*
 
 ---
 
-This privacy policy sets out our policies and procedures on the collection, use and disclosure of your information when you use the service, telling you about your privacy rights and how the law protects you.
+本隐私政策描述了当您使用本服务时，我们关于收集、使用和披露您信息的政策和程序，并告知您所享有的隐私权以及法律如何保护您。
 
-Your personal data is used by us to provide and improve the service. Using the service means you agree to the collection and use of information in accordance with this privacy policy. 🚀
+我们使用您的个人数据来提供和改进本服务。使用本服务即表示您同意我们根据本隐私政策收集和使用信息。
 
-## Interpretation and Definitions 📚
+## 解释与定义
 
-### Interpretation 🔍
-Words with the initial letter capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or in plural. 💡
+### 解释
+首字母大写的词语具有在以下条件下定义的含义。无论其以单数还是复数形式出现，下列定义均具有相同的含义。
 
-### Definitions 📖
-For the purposes of this privacy policy:
+### 定义
+为本隐私政策之目的：
 
-- **Account** means a unique account created for you to access our service or parts of our service. 👤
+- **账户** 指为您创建的用于访问我们服务或服务部分内容的唯一账户。
 
-- **Affiliate** means an entity that controls, is controlled by or is under common control with a party, where "control" means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority. 🏢
+- **关联公司** 指控制一方、被一方控制或与一方共同受控的实体，其中“控制”指拥有50%或以上的股份、股权或其他有权投票选举董事或其他管理机构的证券。
 
-- **Company** (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to **hubtoday**. 🌟
+- **公司** (在本协议中称为“公司”、“我们”或“我们的”) 指 **hubtoday**。
 
-- **Cookies** are small files that are placed on your computer, mobile device or any other device by a website, containing the details of your browsing history on that website among its many uses. 🍪
+- **Cookies** 是网站放置在您的计算机、移动设备或任何其他设备上的小文件，其中包含您在该网站上的浏览历史详情等多种用途。
 
-- **Country** refers to: California, United States. 🌴
+- **国家** 指：美国加利福"尼亚州。
 
-- **Device** means any device that can access the service such as a computer, a cellphone or a digital tablet. 📱
+- **设备** 指任何可以访问本服务的设备，如计算机、手机或数字平板电脑。
 
-- **Personal Data** is any information that relates to an identified or identifiable individual. 🕵️‍♂️
+- **个人数据** 是与已识别或可识别的个人相关的任何信息。
 
-- **Service** refers to the website. 🌐
+- **服务** 指本网站。
 
-- **Service Provider** means any natural or legal person who processes the data on behalf of the company. It refers to third-party companies or individuals employed by the company to facilitate the service, to provide the service on behalf of the company, to perform services related to the service or to assist the company in analyzing how the service is used. 🛠️
+- **服务提供商** 指代表公司处理数据的任何自然人或法人。它指代由公司聘请的第三方公司或个人，以协助提供服务、代表公司提供服务、执行与服务相关的服务或协助公司分析服务使用情况。
 
-- **Usage Data** refers to data collected automatically, generated either by the use of the service or from the service infrastructure itself (for example, the duration of a page visit). 📊
+- **使用数据** 指自动收集的数据，这些数据由使用服务或服务基础设施本身生成（例如，页面访问的持续时间）。
 
-- **Website** refers to **hubtoday**, accessible from `https://ai.hubtoday.app/` 🔗
+- **网站** 指 **hubtoday**，可从 `https://ai.hubtoday.app/` 访问。
 
-- **You** means the individual accessing or using the service, or the company, or other legal entity on behalf of which such individual is accessing or using the service, as applicable. 👋
+- **您** 指访问或使用本服务的个人，或代表该个人访问或使用本服务的公司或其他法律实体。
 
-## Collecting and Using Your Personal Data 📥
+## 收集和使用您的个人数据
 
-### Types of Data Collected 🗂️
+### 收集的数据类型
 
-#### Personal Data 👤
-While using our service, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you. Personally identifiable information may include, but is not limited to: 📝
+#### 个人数据
+在使用我们的服务时，我们可能会要求您提供某些可用于联系或识别您的个人身份信息。个人身份信息可能包括但不限于：
 
-- Email address 📧
-- Usage data 📊
+- 电子邮件地址
+- 使用数据
 
-#### Usage Data 📈
-Usage data is collected automatically when using the service. ⚡
+#### 使用数据
+使用服务时会自动收集使用数据。
 
-Usage data may include information such as your device's Internet Protocol address (e.g. IP address), browser type, browser version, the pages of our service that you visit, the time and date of your visit, the time spent on those pages, unique device identifiers and other diagnostic data. 🔍
+使用数据可能包括您设备的互联网协议地址（例如 IP 地址）、浏览器类型、浏览器版本、您访问我们服务的页面、您访问的时间和日期、在这些页面上花费的时间、唯一设备标识符和其他诊断数据。
 
-Certain information may be collected automatically by us when you access the service by or through a mobile device, including, but not limited to, the type of mobile device you use, your mobile device unique ID, the IP address of your mobile device, your mobile operating system, the type of mobile internet browser you use, unique device identifiers and other diagnostic data. 📱
+当您通过移动设备访问服务时，我们可能会自动收集某些信息，包括但不限于您使用的移动设备类型、您的移动设备唯一ID、您移动设备的IP地址、您的移动操作系统、您使用的移动互联网浏览器类型、唯一设备标识符和其他诊断数据。
 
-Information sent by your browser may also be collected by us whenever you visit our service or when you access the service by or through a mobile device. 🌐
+当您访问我们的服务或通过移动设备访问服务时，我们也可能收集您的浏览器发送的信息。
 
-### Tracking Technologies and Cookies 🍪
-Cookies and similar tracking technologies are used by us to track the activity on our service and store certain information. Beacons, tags, and scripts are the tracking technologies used to collect and track information and to improve and analyze our service. The technologies used by us may include: 🛠️
+### 追踪技术和 Cookies
+我们使用 Cookies 和类似的追踪技术来追踪我们服务上的活动并存储某些信息。使用的追踪技术包括信标、标签和脚本，用于收集和追踪信息，并改进和分析我们的服务。我们使用的技术可能包括：
 
-- **Cookies or Browser Cookies**: A cookie is a small file placed on your device. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, if you do not accept cookies, you may not be able to use some parts of our service. Unless you have adjusted your browser setting so that it will refuse cookies, our service may use cookies. ⚙️
-- **Web Beacons**: Certain sections of our service and our emails may contain small electronic files known as web beacons (also referred to as clear gifs, pixel tags, and single-pixel gifs) that permit the company, for example, to count users who have visited those pages or opened an email and for other related website statistics (for example, recording the popularity of a certain section and verifying system and server integrity). 📊
+- **Cookies 或浏览器 Cookies**：Cookie 是放置在您设备上的一个小文件。您可以指示您的浏览器拒绝所有 Cookies 或在发送 Cookie 时进行提示。但是，如果您不接受 Cookies，您可能无法使用我们服务的某些部分。除非您已调整浏览器设置以拒绝 Cookies，否则我们的服务可能会使用 Cookies。
+- **Web Beacons**：我们服务的某些部分和我们的电子邮件可能包含称为网络信标的小型电子文件（也称为透明GIF、像素标签和单像素GIF），这些文件允许公司（例如）统计访问过这些页面或打开过电子邮件的用户，并用于其他相关的网站统计（例如，记录某个部分的受欢迎程度并验证系统和服务器的完整性）。
 
-Cookies can be "Persistent" or "Session" Cookies. Persistent cookies remain on your personal computer or mobile device when you go offline, while session cookies are deleted as soon as you close your web browser. ⏱️
+Cookies 可以是“持久性”或“会话性”Cookies。当您离线时，持久性 Cookies 会保留在您的个人计算机或移动设备上，而会话性 Cookies 会在您关闭网络浏览器后立即删除。
 
-Session and persistent cookies are used by us for the purposes set out below: 🎯
+我们出于以下目的同时使用会话性和持久性 Cookies：
 
-- **Necessary / Essential Cookies** 🔒
-  - **Type**: Session Cookies ⏳
-  - **Administered by**: Us 🛡️
-  - **Purpose**: These cookies are essential to provide you with services available through the website and to enable you to use some of its features. They help to authenticate users and prevent fraudulent use of user accounts. Without these cookies, the services that you have asked for cannot be provided, and we only use these cookies to provide you with those services. 👍
+- **必要/基本 Cookies**
+  - **类型**：会话 Cookies
+  - **管理者**：我们
+  - **目的**：这些 Cookies 对于通过网站向您提供可用服务以及使您能够使用其某些功能至关重要。它们有助于验证用户身份并防止欺诈性使用用户账户。没有这些 Cookies，您所要求的服务将无法提供，我们仅使用这些 Cookies 为您提供这些服务。
 
-- **Cookies Policy / Notice Acceptance Cookies** ✅
-  - **Type**: Persistent Cookies 🕒
-  - **Administered by**: Us 🛡️
-  - **Purpose**: These cookies identify if users have accepted the use of cookies on the website. 👁️
+- **Cookies 政策 / 通知接受 Cookies**
+  - **类型**：持久性 Cookies
+  - **管理者**：我们
+  - **目的**：这些 Cookies 用于识别用户是否已接受在网站上使用 Cookies。
 
-- **Functionality Cookies** 🎨
-  - **Type**: Persistent Cookies 🕒
-  - **Administered by**: Us 🛡️
-  - **Purpose**: These cookies allow us to remember choices you make when you use the website, such as remembering your login details or language preference. The purpose of these cookies is to provide you with a more personal experience and to avoid you having to re-enter your preferences every time you use the website. 🧠
+- **功能性 Cookies**
+  - **类型**：持久性 Cookies
+  - **管理者**：我们
+  - **目的**：这些 Cookies 使我们能够记住您在使用网站时所做的选择，例如记住您的登录信息或语言偏好。这些 Cookies 的目的是为您提供更个性化的体验，避免您每次使用网站时都必须重新输入您的偏好。
 
-More information about the cookies we use and your choices regarding cookies can be found on our Cookies policy or the cookies section of our privacy policy. 📖
+有关我们使用的 Cookies 和您关于 Cookies 的选择的更多信息，请访问我们的 Cookies 政策或我们隐私政策的 Cookies 部分。
 
-### Use of Your Personal Data 🛠️
-Personal data may be used by the company for the following purposes: 📋
+### 您个人数据的使用
+公司可能为以下目的使用个人数据：
 
-- **To provide and maintain our service**, including to monitor the usage of our service. 💻
-- **To manage your account**: to manage your registration as a user of the service. The personal data you provide can give you access to different functionalities of the service that are available to you as a registered user. 👤
-- **For the performance of a contract**: the development, compliance and undertaking of the purchase contract for the products, items or services you have purchased or of any other contract with us through the service. ✍️
-- **To contact you**: To contact you by email, telephone calls, SMS, or other equivalent forms of electronic communication, such as a mobile application's push notifications regarding updates or informative communications related to the functionalities, products or contracted services, including the security updates, when necessary or reasonable for their implementation. 📞
-- **To provide you with news**, special offers and general information about other goods, services and events which we offer that are similar to those that you have already purchased or enquired about unless you have opted not to receive such information. 🎁
-- **To manage your requests**: To attend and manage your requests to us. 🙋‍♂️
-- **For business transfers**: Your information may be used by us to evaluate or conduct a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of our assets, whether as a going concern or as part of bankruptcy, liquidation, or similar proceeding, in which personal data held by us about our service users is among the assets transferred. 🔄
-- **For other purposes**: Your information may be used by us for other purposes, such as data analysis, identifying usage trends, determining the effectiveness of our promotional campaigns and to evaluate and improve our service, products, services, marketing and your experience. 📈
+- **为提供和维护我们的服务**，包括监控我们服务的使用情况。
+- **为管理您的账户**：管理您作为服务用户的注册。您提供的个人数据可以使您访问作为注册用户可用的不同功能。
+- **为履行合同**：为您购买的产品、物品或服务制定、遵守和履行购买合同，或通过本服务与我们签订的任何其他合同。
+- **为与您联系**：通过电子邮件、电话、短信或其他等效的电子通信形式（如移动应用程序的推送通知）与您联系，告知与功能、产品或已签约服务相关的更新或信息性通信，包括安全更新，当这些是必要或合理的时候。
+- **为您提供新闻**、特别优惠和关于我们提供的其他商品、服务和活动的一般信息，这些信息与您已购买或查询的类似，除非您选择不接收此类信息。
+- **为管理您的请求**：处理和管理您向我们提出的请求。
+- **为业务转让**：我们可能使用您的信息来评估或进行合并、剥离、重组、改组、解散或其他部分或全部资产的出售或转让，无论是以持续经营的方式还是作为破产、清算或类似程序的一部分，其中我们持有的关于我们服务用户的个人数据是转让的资产之一。
+- **为其他目的**：我们可能将您的信息用于其他目的，如数据分析、识别使用趋势、确定我们促销活动的有效性，以及评估和改进我们的服务、产品、营销和您的体验。
 
-Your personal information may be shared by us in the following situations: 🤝
+我们可能在以下情况下共享您的个人信息：
 
-- **With Service Providers**: Your personal information may be shared with service providers to monitor and analyze the use of our service, to contact you. 🌐
-- **For business transfers**: Your personal information may be shared or transferred by us in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company. 💼
-- **With Affiliates**: Your information may be shared with our affiliates, in which case we will require those affiliates to honor this privacy policy. Affiliates include our parent company and any other subsidiaries, joint venture partners or other companies that we control or that are under common control with us. 🏢
-- **With business partners**: Your information may be shared with our business partners to offer you certain products, services or promotions. 🤝
-- **With other users**: When you share personal information or otherwise interact in the public areas with other users, such information may be viewed by all users and may be publicly distributed outside. 🌍
-- **With your consent**: Your personal information may be disclosed for any other purpose with your consent. 👍
+- **与服务提供商共享**：我们可能与服务提供商共享您的个人信息，以监控和分析我们服务的使用情况，并与您联系。
+- **为业务转让**：我们可能在任何合并、公司资产出售、融资或将我们全部或部分业务收购给另一家公司的谈判期间或过程中共享或转让您的个人信息。
+- **与关联公司共享**：我们可能与我们的关联公司共享您的信息，在这种情况下，我们将要求这些关联公司遵守本隐私政策。关联公司包括我们的母公司和任何其他子公司、合资伙伴或我们控制的或与我们共同受控的其他公司。
+- **与业务伙伴共享**：我们可能与我们的业务伙伴共享您的信息，以便为您提供某些产品、服务或促销活动。
+- **与其他用户共享**：当您在公共区域与其他用户共享个人信息或进行互动时，这些信息可能被所有用户查看，并可能在外部公开发布。
+- **经您同意**：经您同意，我们可能为任何其他目的披露您的个人信息。
 
-### Retention of Your Personal Data ⏳
-Your personal data will be retained by the company only for as long as is necessary for the purposes set out in this privacy policy. Your personal data will be retained and used by us to the extent necessary to comply with our legal obligations (for example, if we are required to retain your data to comply with applicable laws), resolve disputes, and enforce our legal agreements and policies. ⚖️
+### 您个人数据的保留
+公司将仅在本隐私政策所述目的所必需的期限内保留您的个人数据。我们将在遵守我们的法律义务（例如，如果我们需要保留您的数据以遵守适用法律）、解决争议和执行我们的法律协议和政策所需的范围内保留和使用您的个人数据。
 
-Usage data will also be retained by the company for internal analysis purposes. Usage data is generally retained for a shorter period of time, except when this data is used to strengthen the security or to improve the functionality of our service, or we are legally obligated to retain this data for longer time periods. 📊
+公司还将为内部分析目的保留使用数据。使用数据通常保留较短时间，除非这些数据用于加强我们服务的安全性或改进其功能，或者我们有法律义务将这些数据保留更长时间。
 
-### Transfer of Your Personal Data ✈️
-Your information, including personal data, is processed at the company's operating offices and in any other places where the parties involved in the processing are located. It means that this information may be transferred to — and maintained on — computers located outside of your state, province, country or other governmental jurisdiction where the data protection laws may differ than those from your jurisdiction. 🌍
+### 您个人数据的传输
+您的信息（包括个人数据）在公司的运营办公室以及参与处理的各方所在的任何其他地方进行处理。这意味着这些信息可能会被传输到并保存在您所在州、省、国家或其他政府管辖区之外的计算机上，这些地方的数据保护法可能与您管辖区的法律不同。
 
-Your consent to this privacy policy followed by your submission of such information represents your agreement to that transfer. 🤝
+您同意本隐私政策并提交此类信息，即表示您同意该传输。
 
-All steps reasonably necessary will be taken by the company to ensure that your data is treated securely and in accordance with this privacy policy and no transfer of your personal data will take place to an organization or a country unless there are adequate controls in place including the security of your data and other personal information. 🛡️
+公司将采取一切合理必要的措施，确保您的数据得到安全处理并符合本隐私政策，除非有足够的控制措施（包括对您的数据和其他个人信息的安全保障），否则不会将您的个人数据传输到任何组织或国家。
 
-### Delete Your Personal Data 🗑️
-You have the right to delete or request that we assist in deleting the personal data that has been collected about you. ❌
+### 删除您的个人数据
+您有权删除或请求我们协助删除我们收集的关于您的个人数据。
 
-Our service may give you the ability to delete certain information about you from within the service. 📱
+我们的服务可能使您能够从服务内部删除有关您的某些信息。
 
-Your information can be updated, amended, or deleted at any time by signing in to your account, if you have one, and visiting the account settings section that allows you to manage personal information. You may also contact us to request access to, correct, or delete any personal information that you have provided to us. ✏️
+您可以随时登录您的账户（如果您有），并访问允许您管理个人信息的账户设置部分，来更新、修改或删除您的信息。您也可以联系我们，请求访问、更正或删除您提供给我们的任何个人信息。
 
-Please note, however, that we may need to retain certain information when we have a legal obligation or lawful basis to do so. 📜
+但请注意，当我们有法律义务或合法依据时，我们可能需要保留某些信息。
 
-### Disclosure of Your Personal Data 📢
+### 您个人数据的披露
 
-#### Business Transactions 💼
-If the company is involved in a merger, acquisition or asset sale, your personal data may be transferred. Notice will be provided by us before your personal data is transferred and becomes subject to a different privacy policy. 📦
+#### 商业交易
+如果公司涉及合并、收购或资产出售，您的个人数据可能会被转移。我们将在您的个人数据被转移并受制于不同的隐私政策之前发出通知。
 
-#### Law enforcement 👮‍♂️
-Under certain circumstances, the company may be required to disclose your personal data if required to do law or in response to valid requests by public authorities (e.g. a court or a government agency). ⚖️
+#### 执法
+在某些情况下，如果法律要求或应公共机构（如法院或政府机构）的有效请求，公司可能被要求披露您的个人数据。
 
-#### Other legal requirements 📜
-Your personal data may be disclosed by the company in the good faith belief that such action is necessary to:
-- Comply with a legal obligation ⚖️
-- Protect and defend the rights or property of the company 🛡️
-- Prevent or investigate possible wrongdoing in connection with the service 🔍
-- Protect the personal safety of users of the service or the public 🦺
-- Protect against legal liability ⚠️
+#### 其他法律要求
+公司可能出于善意相信此类行动是必要的，从而披露您的个人数据，以：
+- 遵守法律义务
+- 保护和捍卫公司的权利或财产
+- 防止或调查与服务相关的可能的不当行为
+- 保护服务用户或公众的人身安全
+- 防范法律责任
 
-### Security of Your Personal Data 🔒
-The security of your personal data is important to us, but remember that no method of transmission over the Internet, or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your personal data, its absolute security cannot be guaranteed by us. 🛡️
+### 您个人数据的安全
+您的个人数据的安全对我们很重要，但请记住，没有任何通过互联网传输的方法或电子存储方法是100%安全的。虽然我们努力使用商业上可接受的方式来保护您的个人数据，但我们不能保证其绝对安全。
 
-## Children's Privacy 👶
-Our service does not address anyone under the age of 13. Personally identifiable information from anyone under the age of 13 is not knowingly collected by us. If you are a parent or guardian and you are aware that your child has provided us with personal data, please contact us. Steps will be taken by us to remove that information from our servers if we become aware that personal data has been collected from anyone under the age of 13 without verification of parental consent. 🛑
+## 儿童隐私
+我们的服务不针对13岁以下的任何人。我们不会故意收集13岁以下任何人的个人身份信息。如果您是父母或监护人，并且您知道您的孩子向我们提供了个人数据，请与我们联系。如果我们发现我们在未经父母同意验证的情况下收集了13岁以下任何人的个人数据，我们将采取措施从我们的服务器中删除该信息。
 
-If consent needs to be relied upon as a legal basis for processing your information and your country requires consent from a parent, parental consent may be required by us before that information is collected and used. 👨‍👩‍👧‍👦
+如果我们需要依赖同意作为处理您信息的法律依据，并且您所在的国家/地区要求父母同意，我们可能会在收集和使用该信息之前要求您父母的同意。
 
-## Links to Other Websites 🔗
-Our service may contain links to other websites that are not operated by us. You will be directed to that third party's site if you click on a third party link. You are strongly advised by us to review the privacy policy of every site you visit. 🌐
+## 指向其他网站的链接
+我们的服务可能包含指向非我们运营的其他网站的链接。如果您点击第三方链接，您将被引导至该第三方的网站。我们强烈建议您查看您访问的每个网站的隐私政策。
 
-No control is assumed by us over, and no responsibility is taken for the content, privacy policies or practices of any third party sites or services. ⚠️
+我们无法控制任何第三方网站或服务的内容、隐私政策或做法，也不承担任何责任。
 
-## Changes to This Privacy Policy 🔄
-Our privacy policy may be updated from time to time. You will be notified of any changes by us by posting the new privacy policy on this page. 📢
+## 本隐私政策的变更
+我们可能会不时更新我们的隐私政策。我们将通过在此页面上发布新的隐私政策来通知您任何变更。
 
-You will be let know via email and/or a prominent notice on our service, prior to the change becoming effective and the "Last updated" date at the top of this privacy policy will be updated by us. 📅
+在变更生效前，我们将通过电子邮件和/或我们服务上的显著通知告知您，并更新本隐私政策顶部的“最后更新日期”。
 
-You are advised to review this privacy policy periodically for any changes. Changes to this privacy policy are effective when they are posted on this page. ⏱️
+建议您定期查看本隐私政策以了解任何变更。本隐私政策的变更在发布于此页面时生效。
 
-## Contact Us 📞
-If you have any questions about this privacy policy, you can contact us by: ✉️
+## 联系我们
+如果您对本隐私政策有任何疑问，您可以通过以下方式联系我们：
 
-- 📧 **Email**: [justlikemaki@foxmail.com](mailto:justlikemaki@foxmail.com) 📬
+- 📧 **邮箱**： [justlikemaki@foxmail.com](mailto:justlikemaki@foxmail.com)
